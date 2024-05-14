@@ -1,0 +1,11 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "preview card",
+      "type": "shell",
+      "runOptions": { "runOn": "folderOpen" },
+      "command": "node src/card.js"
+    }
+  ]
+}
